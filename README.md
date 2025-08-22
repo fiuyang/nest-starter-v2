@@ -1,106 +1,107 @@
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
-</p>
+# 📊 Nest Starter API V2
 
+A starter project built with **NestJS** API project.
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
+---
 
-# Nest Starter API
+## 🚀 Features
 
-## Tech Stack
+- 👥 User Management ✅
+- 🔒 Sign in, sign up, and logout with JWT authentication ✅
+- 🧾 Swagger API Documentation ✅
+- 🔁 Database Seeding 🚧 (ongoing)
+- ⚙️ MikroORM Migrations 🚧 (ongoing)
+- 🐳 Dockerized 🚧 (ongoing)
+---
 
-- **Backend:** NestJS (Node.js/TypeScript)
-- **Database:** PostgreSQL with MikroORM
-- **Authentication:** JWT with Passport
-- **Docs Api:** Swagger
+## 🧰 Technologies Used
 
+- [NestJS](https://nestjs.com)
+- [MikroORM](https://mikro-orm.io)
+- [Swagger](https://swagger.io)
+- [JWT](https://jwt.io)
+---
 
-## Clone the repository:
+## ⚙️ Getting Started
 
-```bash
-   git clone git@github.com:fiuyang/nest-starter-v2.git
-   cd nest-starter-v2
-```
-
-## Copy .env file
-```bash
-   cp .env.example .env
-```
-
-## Install dependencies:
+### 1. Clone the Repository
 
 ```bash
-$ npm install
+git clone git@github.com:fiuyang/nest-starter-v2.git
+cd nest-starter-v2
 ```
 
-## Compile and run the project
+### 2. Setup Environment Variables
 
 ```bash
-# development
-$ npm run start
-
-# watch mode
-$ npm run start:dev
-
-# production mode
-$ npm run start:prod
+cp .env.example .env
 ```
 
-### Check Docs Swagger
-```bash
-$ http://localhost:3000/api/docs/
-```
-
-## Run tests
+### 3. Install Dependencies
 
 ```bash
-# unit tests
-$ npm run test
-
-# e2e tests
-$ npm run test:e2e
-
-# test coverage
-$ npm run test:cov
+npm install
 ```
 
-## Deployment
-
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
-
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+### 4. Run the Application
 
 ```bash
-$ npm install -g mau
-$ mau deploy
+# Development
+npm run start
+
+# Watch mode
+npm run start:dev
+
+# Production
+npm run start:prod
 ```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+---
 
-## Resources
+## 🧩 MikroORM CLI Commands
 
-Check out a few resources that may come in handy when working with NestJS:
+```bash
+# Create a new migration
+npm run mikro:create
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
+# Run all pending migrations
+npm run mikro:up
 
-## Support
+# Revert the latest migration
+npm run mikro:down
 
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
+# Run all seeders
+npm run mikro:seeder
 
-## Stay in touch
+# List all migrations
+npm run migration:list
+```
 
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+---
 
-## License
+## 📄 API Documentation
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+Access Swagger UI at:
+
+> http://localhost:3000/api/docs/
+
+---
+
+## 🤝 Support
+
+NestJS is an MIT-licensed open source project. You can support them by becoming a sponsor:  
+🔗 https://docs.nestjs.com/support
+
+---
+
+## 👤 Author
+
+- Kamil Myśliwiec – [Twitter](https://twitter.com/kammysliwiec)
+- Website – [https://nestjs.com](https://nestjs.com)
+- Twitter – [@nestframework](https://twitter.com/nestframework)
+
+---
+
+## 📜 License
+
+This project is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE)
